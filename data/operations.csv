@@ -1,0 +1,3 @@
+is_spending,amount,category,date,comment
+True,-500.0,Еда,2025-01-05,Продукты
+True,-700.0,Еда,2025-01-11,Выпечка
