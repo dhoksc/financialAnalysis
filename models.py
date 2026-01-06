@@ -1,6 +1,6 @@
 from datetime import date
 
-class Category:       
+class Category:
     def __init__(self, name: str, is_spending: bool = True):
         self.name = name
         self.is_spending = is_spending
