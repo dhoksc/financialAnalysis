@@ -1,15 +1,12 @@
 import tkinter as tk
+import pandas as pd
 from tkinter import ttk, messagebox
 from datetime import date
-from analysis import calculate_summary
-from models import Category, Operation
-from storage import save_operation, load_operations
-from analysis import spending_by_category
-import pandas as pd
-from analysis import summary_by_period
 from tkinter import messagebox
-from analysis import plot_spending_by_category, plot_top_expenses
-from utils import validate_category, validate_comment
+from models.operation import Category, Operation
+from functions.storage import save_operation, load_operations
+from functions.analysis import spending_by_category, plot_spending_by_category, plot_top_expenses, summary_by_period, calculate_summary
+from functions.utils import validate_category, validate_comment
 
 class FinanceApp:
     def __init__(self, root):
